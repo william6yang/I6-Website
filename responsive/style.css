@@ -1,0 +1,151 @@
+/* Responsive Design assignment — William Yang (2026)
+   Mobile-first fluid grid: one column by default, two columns from 48rem.
+   Images use percentage widths; HTML uses srcset for 1x/2x photos. */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --nyu-purple: #57068c;
+  --deep-purple: #3d0566;
+  --light-purple: #e6dcf2;
+  --ink: #24212a;
+  --paper: #ffffff;
+  --canvas: #f2f2f4;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { text-size-adjust: 100%; }
+
+body {
+  /* Percentage width keeps the page flexible; max-width only caps very wide screens. */
+  width: 94%;
+  max-width: 76rem;
+  margin: 0 auto;
+  padding: 1rem 0 1.5rem;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr); /* MOBILE: one column */
+  gap: 1rem;
+}
+
+.site-header, .content, .sidebar, .site-footer { min-width: 0; }
+.site-header {
+  background: var(--light-purple);
+  border: 1px solid #c9b6dc;
+  border-top: .3rem solid var(--nyu-purple);
+  padding: clamp(1rem, 2.8vw, 1.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: .65rem;
+}
+
+.site-title, h1, h2 {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 400;
+  color: var(--deep-purple);
+  line-height: 1.3;
+}
+.site-title { font-size: clamp(1.2rem, 2.6vw, 1.55rem); margin: 0; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.1rem); margin: 0 0 1rem; }
+h2 { font-size: clamp(1.2rem, 2.7vw, 1.4rem); margin: 1.5rem 0 .65rem; }
+p { margin: 0 0 1rem; }
+
+/* Mobile nav uses stacked touch-friendly links. */
+.menu {
+  list-style: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+  padding: 0;
+  margin: 0;
+}
+.menu a {
+  display: block;
+  padding: .45rem .7rem;
+  border-radius: .3rem;
+  text-decoration: none;
+  background: #ffffffa8;
+}
+.menu a[aria-current="page"] {
+  font-weight: bold;
+  background: #fff;
+  border-left: .25rem solid var(--nyu-purple);
+}
+
+.content, .sidebar {
+  background: var(--paper);
+  padding: clamp(1rem, 3.3vw, 1.65rem);
+  overflow-wrap: anywhere;
+}
+.sidebar { border-top: .3rem solid var(--nyu-purple); align-self: start; }
+.sidebar h2:first-child { margin-top: 0; }
+.sidebar ul { padding-left: 1.3rem; }
+.sidebar li { margin-bottom: .35rem; }
+.facts { margin-bottom: 1rem; }
+.facts dt { font-weight: bold; }
+.facts dd { margin: 0 0 .8rem; }
+
+/* Responsive raster images and vector illustrations. */
+img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+figure { margin: 0 0 1.2rem; }
+figcaption { margin: .45rem 0 0; color: #55505a; font-size: .88rem; line-height: 1.5; }
+
+.site-footer { border-top: 1px solid #c8c8ce; padding: .7rem 0; text-align: center; }
+.site-footer p { margin: 0; }
+a:link { color: var(--nyu-purple); }
+a:visited { color: #654080; }
+a:hover { color: #912653; }
+a:focus-visible { outline: .15rem solid #912653; outline-offset: .2rem; }
+
+.skip-link {
+  position: absolute;
+  left: -10000px;
+  top: 0;
+  background: white;
+  padding: .65rem;
+  z-index: 5;
+}
+.skip-link:focus { left: 3%; }
+
+/* DESKTOP / TABLET: fluid two-column article-and-sidebar layout. */
+@media screen and (min-width: 48rem) {
+  body {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    column-gap: 1.25rem;
+    row-gap: 1.25rem;
+  }
+  .site-header, .site-footer { grid-column: 1 / -1; }
+  .site-header {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1rem;
+  }
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: .3rem;
+  }
+  .menu a { background: transparent; padding: .35rem .55rem; }
+  .menu a[aria-current="page"] { border-left: 0; border-bottom: .2rem solid var(--nyu-purple); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 140" width="600" height="140">
+  <title>Five phases of the Moon</title>
+  <rect width="600" height="140" fill="#1a1033"/>
+  <g fill="#3d0566">
+    <circle cx="60" cy="60" r="40"/>
+    <circle cx="180" cy="60" r="40"/>
+    <circle cx="300" cy="60" r="40"/>
+    <circle cx="420" cy="60" r="40"/>
+    <circle cx="540" cy="60" r="40"/>
+  </g>
+  <g fill="#e6dcf2">
+    <path d="M60 20 A40 40 0 0 1 60 100 A25 40 0 0 0 60 20 Z"/>
+    <path d="M180 20 A40 40 0 0 1 180 100 Z"/>
+    <path d="M300 20 A40 40 0 0 1 300 100 A25 40 0 0 1 300 20 Z"/>
+    <circle cx="420" cy="60" r="40"/>
+    <path d="M540 20 A40 40 0 0 0 540 100 A25 40 0 0 1 540 20 Z"/>
+  </g>
+  <g fill="#ffffff" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">
+    <text x="60" y="128">Crescent</text>
+    <text x="180" y="128">First quarter</text>
+    <text x="300" y="128">Gibbous</text>
+    <text x="420" y="128">Full</text>
+    <text x="540" y="128">Waning crescent</text>
+  </g>
+</svg>

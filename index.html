@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introduction to Web Design | William Yang</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <button id="mode-toggle" class="mode-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+    <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+  </button>
+
+  <header>
+    <svg id="logo" class="logo" viewBox="0 0 400 230" width="400" height="230" xmlns="http://www.w3.org/2000/svg" aria-labelledby="logo-title">
+      <title id="logo-title">William Yang logo: a camera with the initials WY, a full-moon lens, and a flash star</title>
+
+      <!-- night sky stars -->
+      <circle class="sky-star" cx="30" cy="30" r="2"/>
+      <circle class="sky-star" cx="70" cy="18" r="1.5"/>
+      <circle class="sky-star" cx="345" cy="22" r="2"/>
+      <circle class="sky-star" cx="380" cy="45" r="1.5"/>
+      <circle class="sky-star" cx="20" cy="75" r="1.5"/>
+
+      <!-- camera strap -->
+      <path class="strap" d="M 52 92 Q 200 -5 348 92"/>
+
+      <!-- viewfinder and shutter button -->
+      <rect class="camera-top" x="120" y="58" width="76" height="30" rx="6"/>
+      <rect class="shutter-base" x="286" y="74" width="36" height="14" rx="4"/>
+      <circle class="shutter" cx="304" cy="70" r="10"/>
+
+      <!-- camera body -->
+      <rect class="camera-body" x="40" y="84" width="320" height="130" rx="22"/>
+      <line class="trim" x1="40" y1="118" x2="360" y2="118"/>
+      <line class="trim" x1="40" y1="180" x2="360" y2="180"/>
+
+      <!-- link 1: initials go to the HTML "me" website -->
+      <a class="logo-link" href="me/">
+        <title>About me</title>
+        <rect class="name-plate" x="58" y="128" width="78" height="44" rx="8"/>
+        <text class="initials" x="97" y="161">WY</text>
+      </a>
+
+      <!-- link 2: moon lens goes to the Raster Graphics moon page -->
+      <a class="logo-link" href="images/">
+        <title>Photographing the Moon</title>
+        <circle class="lens-ring" cx="200" cy="149" r="58"/>
+        <circle class="lens-inner" cx="200" cy="149" r="46"/>
+        <circle class="moon" cx="200" cy="149" r="38"/>
+        <circle class="crater" cx="186" cy="138" r="8"/>
+        <circle class="crater" cx="214" cy="160" r="6"/>
+        <circle class="crater" cx="208" cy="132" r="4"/>
+        <circle class="crater" cx="190" cy="167" r="3.5"/>
+        <path class="glare" d="M 164 132 A 40 40 0 0 1 186 110"/>
+      </a>
+
+      <!-- link 3: flash star goes to the Design Works page -->
+      <a class="logo-link" href="css/design-works.html">
+        <title>Design Works</title>
+        <polygon class="flash" points="308,126 313.3,140.7 328.9,141.2 316.6,150.8 320.9,165.8 308,157 295.1,165.8 299.4,150.8 287.1,141.2 302.7,140.7"/>
+      </a>
+    </svg>
+
+    <h1>Introduction to Web Design</h1>
+    <p>My name is William Yang. I am a student at NYU Tisch studying Interactive Media Arts. I am interested in photography, product design, and technology.</p>
+    <p id="daily-message">Welcome to my web design portfolio.</p>
+  </header>
+
+  <main>
+    <ul>
+      <li><a href="me/">HTML</a></li>
+      <li><a href="css/">CSS</a></li>
+      <li><a href="images/">Raster Graphics</a></li>
+      <li><a href="index.html#logo">Vector Graphics</a></li>
+      <li><a href="layout/">Website Layout</a></li>
+      <li><a href="responsive/index.html">Responsive Design</a></li>
+      <li><a href="images/index.html">JavaScript Control</a></li>
+      <li><a href="interaction/index.html">JavaScript Interaction</a></li>
+      <li>Final Project</li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 William Yang</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,205 @@
+/* Styles for William Yang's assignments page */
+
+/* Light and dark color palettes, switched by portfolio.js */
+body {
+    background-color: white;
+    color: black;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: #14111a;
+    color: #e9e5ef;
+}
+
+body.dark-mode a:link { color: #c9a6ee; }
+body.dark-mode a:visited { color: #b79bd6; }
+
+/* Color mode icon */
+.mode-toggle {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    width: 2.6rem;
+    height: 2.6rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #c9b6dc;
+    border-radius: 50%;
+    background-color: #e6dcf2;
+    color: #3d0566;
+    cursor: pointer;
+}
+
+.mode-toggle svg { width: 1.4rem; height: 1.4rem; }
+.mode-toggle .icon-sun { display: none; }
+
+body.dark-mode .mode-toggle {
+    background-color: #241a33;
+    border-color: #3b2d52;
+    color: #f2c94c;
+}
+body.dark-mode .mode-toggle .icon-sun { display: block; }
+body.dark-mode .mode-toggle .icon-moon { display: none; }
+
+/* SVG logo */
+.logo {
+    display: block;
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+    background-color: #1a1033;
+    border-radius: 16px;
+}
+
+/* Highlight the logo when the "Vector Graphics" link is clicked */
+.logo:target {
+    animation: logo-glow 1.2s ease-in-out 2;
+}
+
+@keyframes logo-glow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(192, 57, 115, 0); }
+    50% { box-shadow: 0 0 0 8px rgba(192, 57, 115, 0.8); }
+}
+
+.logo .sky-star {
+    fill: white;
+}
+
+.logo .strap {
+    fill: none;
+    stroke: #e6dcf2;
+    stroke-width: 6;
+    stroke-linecap: round;
+}
+
+.logo .camera-top,
+.logo .shutter-base {
+    fill: #3d0566;
+}
+
+.logo .shutter {
+    fill: #c03973;
+}
+
+.logo .camera-body {
+    fill: #57068c;
+}
+
+.logo .trim {
+    stroke: #3d0566;
+    stroke-width: 4;
+}
+
+.logo .name-plate {
+    fill: #3d0566;
+    stroke: #e6dcf2;
+    stroke-width: 2;
+}
+
+.logo .initials {
+    fill: white;
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    text-anchor: middle;
+}
+
+.logo .lens-ring {
+    fill: #222;
+    stroke: #e6dcf2;
+    stroke-width: 4;
+}
+
+.logo .lens-inner {
+    fill: #0d0d0d;
+}
+
+.logo .moon {
+    fill: #d9d9d9;
+}
+
+.logo .crater {
+    fill: #b3b3b3;
+}
+
+.logo .glare {
+    fill: none;
+    stroke: white;
+    stroke-width: 4;
+    stroke-linecap: round;
+    opacity: 0.6;
+}
+
+.logo .flash {
+    fill: #f2c94c;
+}
+
+/* Blue palette on days without Web Design class. */
+.logo.non-class-day { background-color: #101d35; }
+.logo.non-class-day .camera-body { fill: #2463a0; }
+.logo.non-class-day .camera-top,
+.logo.non-class-day .shutter-base,
+.logo.non-class-day .name-plate { fill: #163d67; }
+.logo.non-class-day .trim { stroke: #163d67; }
+.logo.non-class-day .shutter { fill: #65b5dc; }
+
+/* Animate the parts that are links */
+.logo-link .name-plate,
+.logo-link .moon,
+.logo-link .lens-ring,
+.logo-link .flash {
+    transition: fill 0.2s, stroke 0.2s, transform 0.2s;
+    transform-box: fill-box;
+    transform-origin: center;
+}
+
+.logo-link {
+    cursor: pointer;
+}
+
+/* Hover link states */
+.logo-link:hover .name-plate,
+.logo.non-class-day .logo-link:hover .name-plate {
+    fill: #c03973;
+}
+
+.logo-link:hover .moon {
+    fill: #fff6cc;
+}
+
+.logo-link:hover .lens-ring {
+    stroke: #c03973;
+}
+
+.logo-link:hover .flash {
+    fill: #c03973;
+    transform: rotate(36deg) scale(1.2);
+}
+
+/* Active link states */
+.logo-link:active .name-plate,
+.logo.non-class-day .logo-link:active .name-plate {
+    fill: red;
+}
+
+.logo-link:active .moon {
+    fill: #f2c94c;
+    transform: scale(0.9);
+}
+
+.logo-link:active .lens-ring {
+    stroke: red;
+}
+
+.logo-link:active .flash {
+    fill: red;
+    transform: rotate(72deg) scale(0.9);
+}
+
+/* Keyboard focus */
+.logo-link:focus {
+    outline: 2px solid #f2c94c;
+}

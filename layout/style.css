@@ -1,0 +1,83 @@
+/* Shared styles for all three pages. */
+@font-face {
+    font-family: "Montserrat";
+    src: url("fonts/montserrat.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f2f2f2;
+    color: #222;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    /* Grid creates the main column and sidebar. */
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    gap: 20px;
+}
+
+.site-header, .site-footer { grid-column: 1 / -1; }
+
+.site-header {
+    padding: 20px;
+    background: #e6dcf2;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.site-title, h1, h2 {
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 400;
+    color: #3d0566;
+    line-height: 1.3;
+}
+
+.site-title { font-size: 22px; margin: 0; }
+h1 { font-size: 28px; margin-top: 0; }
+h2 { font-size: 21px; }
+
+/* Flexbox keeps navigation on one row when space allows. */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a[aria-current="page"] { font-weight: bold; }
+.content, .sidebar { padding: 20px; background: white; }
+.sidebar { align-self: start; border-top: 4px solid #57068c; }
+.sidebar h2 { margin-top: 0; }
+.sidebar ul { padding-left: 20px; }
+img { display: block; max-width: 100%; height: auto; }
+figure { margin: 0 0 20px; }
+figcaption { font-size: 14px; color: #555; margin-top: 6px; }
+.facts dt, .label { font-weight: bold; }
+.facts dd { margin: 0 0 12px; }
+.sidebar .settings { padding: 0; list-style: none; }
+.settings li { display: flex; justify-content: space-between; gap: 12px; }
+a:link { color: #57068c; }
+a:visited { color: #654080; }
+a:hover { color: #912653; }
+a:focus-visible { outline: 2px solid #912653; outline-offset: 3px; }
+.site-footer { text-align: center; border-top: 1px solid #ccc; }
+
+.skip-link { position: absolute; left: -10000px; }
+.skip-link:focus { left: 20px; top: 0; padding: 10px; background: white; }
+
+@media (max-width: 700px) {
+    body { grid-template-columns: 1fr; padding: 12px; gap: 12px; }
+}

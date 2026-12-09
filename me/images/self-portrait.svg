@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Self-portrait of William Yang</title>
+  <!-- Converted from my p5.js self-portrait sketch -->
+  <rect width="400" height="400" fill="rgb(219,231,239)"/>
+
+  <!-- back hair -->
+  <ellipse cx="200" cy="163" rx="117.5" ry="105" fill="rgb(25,28,37)"/>
+
+  <!-- neck -->
+  <rect x="165" y="280" width="70" height="100" fill="rgb(218,165,135)"/>
+
+  <!-- ears and face -->
+  <g fill="rgb(235,187,157)">
+    <ellipse cx="110" cy="215" rx="14" ry="22.5"/>
+    <ellipse cx="290" cy="215" rx="14" ry="22.5"/>
+    <ellipse cx="200" cy="210" rx="90" ry="105"/>
+  </g>
+
+  <!-- front hair -->
+  <path fill="rgb(25,28,37)" d="M96 191 C75 142 86 97 114 76 C138 49 178 44 202 63 C228 47 263 48 286 73 C316 97 322 163 302 196 L289 209 C291 190 288 175 282 166 C274 190 259 195 245 198 C250 180 235 161 221 151 C221 166 224 179 229 187 C210 177 197 161 196 147 C181 178 163 191 147 194 C153 182 154 170 152 163 C141 184 126 190 118 192 C114 198 111 204 107 211 Z"/>
+
+  <!-- hair strands -->
+  <g fill="none" stroke="rgb(48,53,66)" stroke-width="3">
+    <path d="M181 81 C157 85 137 103 130 125"/>
+    <path d="M220 81 C245 83 265 99 275 122"/>
+  </g>
+
+  <!-- eyes -->
+  <circle cx="165" cy="210" r="7.5" fill="black"/>
+  <circle cx="235" cy="210" r="7.5" fill="black"/>
+
+  <!-- shirt -->
+  <ellipse cx="200" cy="420" rx="145" ry="95" fill="rgb(22,43,78)"/>
+
+  <!-- nose and mouth -->
+  <g fill="none" stroke="rgb(65,40,30)" stroke-width="2">
+    <path d="M187 240 A13 14 0 0 1 213 240"/>
+    <path d="M233.41 261.08 A37.5 20 0 0 1 166.59 261.08"/>
+  </g>
+</svg>

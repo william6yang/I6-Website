@@ -1,0 +1,78 @@
+/* Simple CSS for William Yang's website */
+body {
+    background-color: #f2f2f2;
+    color: #222;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* ID selector */
+#portfolio {
+    padding: 20px;
+}
+
+/* Class selector #1 */
+.site-header {
+    background-color: #e6dcf2;
+    padding: 15px;
+    border: 1px solid #cccccc;
+}
+
+/* Class selector #2 */
+.content {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 15px;
+    background-color: white;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+}
+
+h2 {
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+nav a {
+    margin-right: 12px;
+}
+
+a:link { color: #57068c; }
+a:visited { color: #654080; }
+a:hover { color: #c03973; }
+a:active { color: red; }
+
+/* An example of float */
+.float-photo {
+    float: right;
+    width: 40%;
+    height: auto;
+    margin: 0 0 15px 20px;
+}
+
+/* Clear the floated picture */
+.clearfix::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.main-photo {
+    max-width: 100%;
+    height: auto;
+}
+
+.site-footer {
+    clear: both;
+    text-align: center;
+    padding: 15px;
+}
